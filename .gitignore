@@ -1,0 +1,115 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+.pnp.cjs
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+.yarn/install-state.gz
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+
+# Next.js
+/.next/
+/out/
+next-devtools/
+
+# Production / build output
+/build
+/dist
+*.tsbuildinfo
+
+# Environment & secrets (never commit real values)
+.env
+.env.*
+!.env.example
+!.env*.example
+
+# API keys, certs, credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+credentials.json
+secrets.json
+serviceAccountKey.json
+firebase-adminsdk*.json
+*.keystore
+.npmrc
+!.npmrc.example
+
+# Hosting / deploy
+.vercel
+.netlify
+.turbo
+
+# Logs & debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Testing & coverage
+/coverage
+.nyc_output
+*.lcov
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor / IDE (local settings only)
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# VS Code — ignore local workspace settings; keep shared extensions.json if added later
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+
+# Cursor (local agent/cache — do not publish)
+.cursor/
+*.cursor.json.local
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional: local scratch / temp
+tmp/
+temp/
+.cache/
+*.local
+
+# Storybook / Playwright (if added later)
+storybook-static/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Sentry / analytics local config (if added later)
+.sentryclirc
